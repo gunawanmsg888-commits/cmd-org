@@ -33,11 +33,11 @@
     <title>DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1</title>
     <meta name="description" content="DULTOGEL Login situs Toto togel 4d resmi & aman hanya disini, Situs Togel online terpercaya dengan dukungan kemanan 24 jam dengan bonus harian dan mingguan hingga jutaan rupiah.">
     <link rel="amphtml" href="https://cmd-org.pages.dev/"/>
-    <link rel="alternate" hreflang="id-id" href="https://cmd.org.do/contacto/"/>
-    <link rel="alternate" href="https://cmd.org.do/contacto/"/>
-    <link rel="alternate" hreflang="id" href="https://cmd.org.do/contacto/"/>
-    <link rel="alternate" hreflang="en" href="https://cmd.org.do/contacto/"/>
-    <link rel="alternate" hreflang="x-default" href="https://cmd.org.do/contacto/"/>
+    <link rel="alternate" hreflang="id-id" href="https://halalhmc.org/contact/"/>
+    <link rel="alternate" href="https://halalhmc.org/contact/"/>
+    <link rel="alternate" hreflang="id" href="https://halalhmc.org/contact/"/>
+    <link rel="alternate" hreflang="en" href="https://halalhmc.org/contact/"/>
+    <link rel="alternate" hreflang="x-default" href="https://halalhmc.org/contact/"/>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="google-site-verification" content="WDwXP9fbRk0PSoqD42-T9ZVuVYSi2BYDiF0oYZdqacc" />
     <link rel="icon" type="image/x-icon" href="https://milpedia.org/img/favicondul1.png">
@@ -50,7 +50,7 @@
     <link rel="stylesheet" href="https://public-assets.envato-static.com/assets/market/pages/default/index-ffa1c54dffd67e25782769d410efcfaa8c68b66002df4c034913ae320bfe6896.css" media="all">
     <script src="https://public-assets.envato-static.com/assets/components/brand_neue_tokens-f25ae27cb18329d3bba5e95810e5535514237937774fca40a02d8e2635fa20d6.js" nonce="TFNQUvYHwdi8uHoMheRs/Q==" defer></script>
     <meta name="theme-color" content="#333333">
-    <link rel="canonical" href="https://cmd.org.do/contacto/">
+    <link rel="canonical" href="https://halalhmc.org/contact/">
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -65,10 +65,10 @@
   },
   "sku": "DULTOGEL",
   "mpn": "88HOKI-15",
-  "url": "https://cmd.org.do/contacto/",
+  "url": "https://halalhmc.org/contact/",
   "offers": {
     "@type": "Offer",
-    "url": "https://cmd.org.do/contacto/",
+    "url": "https://halalhmc.org/contact/",
     "priceCurrency": "IDR",
     "price": "0.00",
     "priceValidUntil": "2025-10-21",
@@ -122,31 +122,31 @@
       "@type": "ListItem",
       "position": 1,
       "name": "DULTOGEL",
-      "item": "https://cmd.org.do/contacto/"
+      "item": "https://halalhmc.org/contact/"
     },
     {
       "@type": "ListItem",
       "position": 2,
       "name": "DUL TOGEL",
-      "item": "https://cmd.org.do/contacto/"
+      "item": "https://halalhmc.org/contact/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "DULTOGEL LOGIN",
-      "item": "https://cmd.org.do/contacto/"
+      "item": "https://halalhmc.org/contact/"
     },
     {
       "@type": "ListItem",
       "position": 4,
       "name": "DULTOGEL DAFTAR",
-      "item": "https://cmd.org.do/contacto/"
+      "item": "https://halalhmc.org/contact/"
     },
     {
       "@type": "ListItem",
       "position": 5,
       "name": "DULTOGEL SITUS",
-      "item": "https://cmd.org.do/contacto/"
+      "item": "https://halalhmc.org/contact/"
     }
   ]
 }
@@ -157,7 +157,7 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "DULTOGEL",
-  "url": "https://cmd.org.do/contacto/",
+  "url": "https://halalhmc.org/contact/",
   "logo": "https://4d-toto.routlog.com/img/COUCOBO.gif",
   "sameAs": [
     "https://www.facebook.com/DULTOGEL",
@@ -235,7 +235,7 @@
     <meta property="og:description" content="DULTOGEL Login situs Toto togel 4d resmi & aman hanya disini, Situs Togel online terpercaya dengan dukungan kemanan 24 jam dengan bonus harian dan mingguan hingga jutaan rupiah.">
     <meta property="og:image" content="https://milpedia.org/img/Dulto1.jpg"/>
     <meta property="og:image:alt" content="DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1"/>
-    <meta property="og:url" content="https://cmd.org.do/contacto/">
+    <meta property="og:url" content="https://halalhmc.org/contact/">
     <meta property="og:type" content="website">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image"/>
@@ -245,7 +245,7 @@
     <meta name="twitter:image:alt" content="DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1"/>
     <meta property="og:title" content="DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://cmd.org.do/contacto/">
+    <meta property="og:url" content="https://halalhmc.org/contact/">
     <meta property="og:image" content="https://milpedia.org/img/Dulto1.jpg"/>
     <meta property="og:image:alt" content="DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1"/>
     <meta property="og:description" content="DULTOGEL Login situs Toto togel 4d resmi & aman hanya disini, Situs Togel online terpercaya dengan dukungan kemanan 24 jam dengan bonus harian dan mingguan hingga jutaan rupiah.">
@@ -643,7 +643,7 @@
         <div class="page__off-canvas--left overflow" bis_skin_checked="1">
             <div class="off-canvas-left js-off-canvas-left" bis_skin_checked="1">
                 <div class="off-canvas-left__top" bis_skin_checked="1">
-                    <a href="https://cmd.org.do/contacto/">EnvatoMarket</a>
+                    <a href="https://halalhmc.org/contact/">EnvatoMarket</a>
                 </div>
 
                 <div class="off-canvas-left__current-site -color-themeforest" bis_skin_checked="1">
@@ -651,40 +651,40 @@
                         Web Themes &amp; Templates
                     </span>
 
-                    <a class="off-canvas-left__current-site-toggle -white-arrow -color-themeforest" data-view="dropdown" data-dropdown-target=".off-canvas-left__sites" href="https://cmd.org.do/contacto/"></a>
+                    <a class="off-canvas-left__current-site-toggle -white-arrow -color-themeforest" data-view="dropdown" data-dropdown-target=".off-canvas-left__sites" href="https://halalhmc.org/contact/"></a>
                 </div>
 
                 <div class="off-canvas-left__sites is-hidden" id="off-canvas-sites" bis_skin_checked="1">
-                    <a class="off-canvas-left__site" href="https://cmd.org.do/contacto/">
+                    <a class="off-canvas-left__site" href="https://halalhmc.org/contact/">
                         <span class="off-canvas-left__site-title">
                             Code
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://cmd.org.do/contacto/">
+                    <a class="off-canvas-left__site" href="https://halalhmc.org/contact/">
                         <span class="off-canvas-left__site-title">
                             Video
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://cmd.org.do/contacto/">
+                    <a class="off-canvas-left__site" href="https://halalhmc.org/contact/">
                         <span class="off-canvas-left__site-title">
                             Audio
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://cmd.org.do/contacto/">
+                    <a class="off-canvas-left__site" href="https://halalhmc.org/contact/">
                         <span class="off-canvas-left__site-title">
                             Graphics
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://cmd.org.do/contacto/">
+                    <a class="off-canvas-left__site" href="https://halalhmc.org/contact/">
                         <span class="off-canvas-left__site-title">Photos
                         </span>
                         <i class="e-icon -icon-right-open"></i>
                     </a>
-                    <a class="off-canvas-left__site" href="https://cmd.org.do/contacto/">
+                    <a class="off-canvas-left__site" href="https://halalhmc.org/contact/">
                         <span class="off-canvas-left__site-title">
                             3D Files
                         </span>
@@ -693,7 +693,7 @@
                 </div>
 
                 <div class="off-canvas-left__search" bis_skin_checked="1">
-                    <form id="search" action="https://cmd.org.do/contacto/" accept-charset="UTF-8" method="get">
+                    <form id="search" action="https://halalhmc.org/contact/" accept-charset="UTF-8" method="get">
                         <div class="search-field -border-none" bis_skin_checked="1">
                             <div class="search-field__input" bis_skin_checked="1">
                                 <input id="term" name="term" type="search" placeholder="Search" class="search-field__input-field">
@@ -708,391 +708,391 @@
                 <ul>
 
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-all-items" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-all-items" href="https://halalhmc.org/contact/">
                             All Items
                         </a>
                         <ul class="is-hidden" id="off-canvas-all-items">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Popular Files</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Popular Files</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Featured Files</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Featured Files</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Top New Files</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Top New Files</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Follow Feed</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Follow Feed</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Top Authors</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Top Authors</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Top New
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Top New
                                     Authors</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Public Collections</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Public Collections</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">View All Categories</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">View All Categories</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-wordpress" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-wordpress" href="https://halalhmc.org/contact/">
                             WordPress
                         </a>
                         <ul class="is-hidden" id="off-canvas-wordpress">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Show all
                                     WordPress</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Blog /
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Blog /
                                     Magazine</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">BuddyPress</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">BuddyPress</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Corporate</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Corporate</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Creative</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Creative</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Directory &amp; Listings</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Directory &amp; Listings</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">eCommerce</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">eCommerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Education</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Education</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Elementor</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Elementor</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Entertainment</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Entertainment</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Mobile</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Mobile</a>
                             </li>
-                            <li><a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Nonprofit</a>
+                            <li><a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Nonprofit</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Real
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Real
                                     Estate</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Retail</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Retail</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Technology</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Technology</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Wedding</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Wedding</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Miscellaneous</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">WordPress Plugins</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">WordPress Plugins</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-elementor" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-elementor" href="https://halalhmc.org/contact/">
                             Elementor
                         </a>
                         <ul class="is-hidden" id="off-canvas-elementor">
-                            <li><a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Template Kits</a></li>
+                            <li><a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Template Kits</a></li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Plugins</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Plugins</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Themes</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Themes</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
 
-                        <a class="off-canvas-category-link--empty" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link--empty" href="https://halalhmc.org/contact/">
                             Hosting
                         </a>
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-html" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-html" href="https://halalhmc.org/contact/">
                             HTML
                         </a>
                         <ul class="is-hidden" id="off-canvas-html">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Show all
                                     HTML</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Admin Templates</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Admin Templates</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Corporate</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Corporate</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Creative</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Creative</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Entertainment</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Entertainment</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Mobile</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Mobile</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Nonprofit</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Nonprofit</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Personal</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Personal</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Retail</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Retail</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Specialty Pages</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Specialty Pages</a>
                             </li><li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Technology</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Technology</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Wedding</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Wedding</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Miscellaneous</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-shopify" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-shopify" href="https://halalhmc.org/contact/">
                             Shopify
                         </a>
                         <ul class="is-hidden" id="off-canvas-shopify">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Show all
                                     Shopify</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Fashion</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Fashion</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Shopping</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Shopping</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Health &amp; Beauty</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Health &amp; Beauty</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Technology</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Technology</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Entertainment</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Entertainment</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Miscellaneous</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
 
-                        <a class="off-canvas-category-link--empty" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link--empty" href="https://halalhmc.org/contact/">
                             Jamstack
                         </a>
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-marketing" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-marketing" href="https://halalhmc.org/contact/">
                             Marketing
                         </a><ul class="is-hidden" id="off-canvas-marketing">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Show all
                                     Marketing</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Email Templates</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Email Templates</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Landing Pages</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Landing Pages</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Unbounce Landing Pages</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Unbounce Landing Pages</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-cms" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-cms" href="https://halalhmc.org/contact/">
                             CMS
                         </a>
                         <ul class="is-hidden" id="off-canvas-cms">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Show all CMS</a></li><li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Show all CMS</a></li><li>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Concrete5</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Concrete5</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Drupal</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Drupal</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">HubSpot CMS Hub</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">HubSpot CMS Hub</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Joomla</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Joomla</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">MODX
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">MODX
                                     Themes</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Moodle</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Moodle</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Webflow</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Webflow</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Weebly</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Weebly</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Miscellaneous</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-ecommerce" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-ecommerce" href="https://halalhmc.org/contact/">
                             eCommerce
                         </a>
                         <ul class="is-hidden" id="off-canvas-ecommerce">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Show all
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Show all
                                     eCommerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">WooCommerce</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">WooCommerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">BigCommerce</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">BigCommerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Drupal Commerce</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Drupal Commerce</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Easy Digital Downloads</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Easy Digital Downloads</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Ecwid</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Ecwid</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Magento</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Magento</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">OpenCart</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">OpenCart</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">PrestaShop</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">PrestaShop</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Shopify</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Shopify</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Ubercart</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Ubercart</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">VirtueMart</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">VirtueMart</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Zen
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Zen
                                     Cart</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Miscellaneous</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Miscellaneous</a>
                             </li>
                         </ul></li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-ui-templates" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-ui-templates" href="https://halalhmc.org/contact/">
                             UI Templates
                         </a>
                         <ul class="is-hidden" id="off-canvas-ui-templates">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Popular Items</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Popular Items</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Figma</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Figma</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Adobe
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Adobe
                                     XD</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Photoshop</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Photoshop</a>
                             </li><li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Sketch</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Sketch</a>
                             </li>
                         </ul>
 
                     </li>
                     <li>
 
-                        <a class="off-canvas-category-link--empty" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link--empty" href="https://halalhmc.org/contact/">
                             Plugins
                         </a>
                     </li>
                     <li>
-                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-more" href="https://cmd.org.do/contacto/">
+                        <a class="off-canvas-category-link" data-view="dropdown" data-dropdown-target="#off-canvas-more" href="https://halalhmc.org/contact/">
                             More
                         </a>
                         <ul class="is-hidden" id="off-canvas-more">
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Blogging</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Blogging</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Courses</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Courses</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Facebook Templates</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Facebook Templates</a>
                             </li>
-                            <li><a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Free Elementor Templates</a>
+                            <li><a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Free Elementor Templates</a>
                             </li><li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Free
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Free
                                     WordPress Themes</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Forums</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Forums</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Ghost
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Ghost
                                     Themes</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub" href="https://cmd.org.do/contacto/">Tumblr</a>
+                                <a class="off-canvas-category-link--sub" href="https://halalhmc.org/contact/">Tumblr</a>
                             </li>
                             <li>
-                                <a class="off-canvas-category-link--sub external-link elements-nav__category-link" target="_blank" data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;sub nav&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionName&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;sub nav&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionName&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionType&quoquot;:&quot;elements referral&quot;}}" href="https://cmd.org.do/contacto/">Unlimited
+                                <a class="off-canvas-category-link--sub external-link elements-nav__category-link" target="_blank" data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;sub nav&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionName&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;sub nav&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionName&quot;:&quot;Unlimited Creative Assets&quot;,&quot;promotionType&quoquot;:&quot;elements referral&quot;}}" href="https://halalhmc.org/contact/">Unlimited
                                     Creative Assets</a>
                             </li>
                         </ul>
@@ -1100,7 +1100,7 @@
                     </li>
 
                     <li>
-                        <a class="elements-nav__category-link external-link" target="_blank" data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionName&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionName&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" href="https://cmd.org.do/contacto/">Unlimited
+                        <a class="elements-nav__category-link external-link" target="_blank" data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionName&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionName&quot;:&quot;switcher_mobile_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" href="https://halalhmc.org/contact/">Unlimited
                             Downloads</a>
                     </li>
 
@@ -1112,7 +1112,7 @@
 
         <div class="page__off-canvas--right overflow" bis_skin_checked="1">
             <div class="off-canvas-right" bis_skin_checked="1">
-                <a class="off-canvas-right__link--cart" href="https://cmd.org.do/contacto/">
+                <a class="off-canvas-right__link--cart" href="https://halalhmc.org/contact/">
                     Guest Cart
                     <div class="shopping-cart-summary is-empty" data-view="cartCount" bis_skin_checked="1">
                         <span class="js-cart-summary-count shopping-cart-summary__count">0</span>
@@ -1137,7 +1137,7 @@
                         <div class="site-header__mini is-hidden-desktop" bis_skin_checked="1">
                             <div class="header-mini" bis_skin_checked="1">
                                 <div class="header-mini__button--cart" bis_skin_checked="1">
-                                    <a class="btn btn--square" href="https://cmd.org.do/contacto/">
+                                    <a class="btn btn--square" href="https://halalhmc.org/contact/">
                                         <svg width="14px" height="14px" viewBox="0 0 14 14" class="header-mini__button-cart-icon" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img">
                                             <title>Cart</title>
                                             <path d="M 0.009 1.349 C 0.009 1.753 0.347 2.086 0.765 2.086 C 0.765 2.086 0.766 2.086 0.767 2.086 L 0.767 2.09 L 2.289 2.09 L 5.029 7.698 L 4.001 9.507 C 3.88 9.714 3.812 9.958 3.812 10.217 C 3.812 11.028 4.496 11.694 5.335 11.694 L 14.469 11.694 L 14.469 11.694 C 14.886 11.693 15.227 11.36 15.227 10.957 C 15.227 10.552 14.886 10.221 14.469 10.219 L 14.469 10.217 L 5.653 10.217 C 5.547 10.217 5.463 10.135 5.463 10.031 L 5.487 9.943 L 6.171 8.738 L 11.842 8.738 C 12.415 8.738 12.917 8.436 13.175 7.978 L 15.901 3.183 C 15.96 3.08 15.991 2.954 15.991 2.828 C 15.991 2.422 15.65 2.09 15.23 2.09 L 3.972 2.09 L 3.481 1.077 L 3.466 1.043 C 3.343 0.79 3.084 0.612 2.778 0.612 C 2.777 0.612 0.765 0.612 0.765 0.612 C 0.347 0.612 0.009 0.943 0.009 1.349 Z M 3.819 13.911 C 3.819 14.724 4.496 15.389 5.335 15.389 C 6.171 15.389 6.857 14.724 6.857 13.911 C 6.857 13.097 6.171 12.434 5.335 12.434 C 4.496 12.434 3.819 13.097 3.819 13.911 Z M 11.431 13.911 C 11.431 14.724 12.11 15.389 12.946 15.389 C 13.784 15.389 14.469 14.724 14.469 13.911 C 14.469 13.097 13.784 12.434 12.946 12.434 C 12.11 12.434 11.431 13.097 11.431 13.911 Z">
@@ -1153,21 +1153,21 @@
                                     </a>
                                 </div>
                                 <div class="header-mini__button--account" bis_skin_checked="1">
-                                    <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="right" href="https://cmd.org.do/contacto/">
+                                    <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="right" href="https://halalhmc.org/contact/">
                                         <i class="e-icon -icon-person"></i>
                                         <span class="is-hidden">Account</span>
                                     </a>
                                 </div>
 
                                 <div class="header-mini__button--categories" bis_skin_checked="1">
-                                    <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="left" href="https://cmd.org.do/contacto/">
+                                    <a class="btn btn--square" data-view="offCanvasNavToggle" data-off-canvas="left" href="https://halalhmc.org/contact/">
                                         <i class="e-icon -icon-hamburger"></i>
                                         <span class="is-hidden">Sites, Search &amp; Categories</span>
                                     </a>
                                 </div>
 
                                 <div class="header-mini__logo" bis_skin_checked="1">
-                                    <a href="https://cmd.org.do/contacto/">
+                                    <a href="https://halalhmc.org/contact/">
                                         <img alt="Logo Baru" src="https://4d-toto.routlog.com/img/COUCOBO.gif" style="height:40px; width:auto; display:inline-block;">
                                     </a>
                                 </div>
@@ -1182,19 +1182,19 @@
 
                             <div class="grid-container -layout-wide" bis_skin_checked="1">
                                 <div class="global-header__wrapper" bis_skin_checked="1">
-                                    <a href="https://cmd.org.do/contacto/">
+                                    <a href="https://halalhmc.org/contact/">
                                         <img height="50" alt="Envato Market" class="global-header__logo" src="https://4d-toto.routlog.com/img/COUCOBO.gif">
                                     </a>
                                     <nav class="global-header-menu" role="navigation">
                                         <ul class="global-header-menu__list">
                                             <li class="global-header-menu__list-item">
-                                                <a class="global-header-menu__link" href="https://cmd.org.do/contacto/">
+                                                <a class="global-header-menu__link" href="https://halalhmc.org/contact/">
                                                     <span class="global-header-menu__link-text">
                                                         DULTOGEL
                                                     </span>
                                                 </a>
                                             </li><li class="global-header-menu__list-item">
-                                                <a class="global-header-menu__link" href="https://cmd.org.do/contacto/">
+                                                <a class="global-header-menu__link" href="https://halalhmc.org/contact/">
                                                     <span class="global-header-menu__link-text">
                                                         SITUS TOTO
                                                     </span>
@@ -1215,7 +1215,7 @@
                                                         DAFTAR
                                                     </span>
                                                 </a>
-                                                </li><li class="global-header-menu__list-item -background-light -border-radius"><a id="spec-link-cart" class="global-header-menu__link h-pr1" href="https://cmd.org.do/contacto/">
+                                                </li><li class="global-header-menu__list-item -background-light -border-radius"><a id="spec-link-cart" class="global-header-menu__link h-pr1" href="https://halalhmc.org/contact/">
 
                                                         <svg width="16px" height="16px" viewBox="0 0 16 16" class="global-header-menu__icon global-header-menu__icon-cart" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img">
                                                         <title>Cart</title>
@@ -1243,7 +1243,7 @@
                         </div>
 <style>.button-login-daftar{display:grid;grid-template-columns:repeat(2,1fr);font-weight:700;gap:12px;padding:10px}.button-login-daftar a{text-align:center;text-decoration:none;text-transform:uppercase;letter-spacing:1.5px;transition:all .4s ease}.login,.register,.login-button,.register-button{color:#fff!important;padding:15px 10px;font-size:15px;border-radius:8px;background:linear-gradient(135deg,#000 0%,#1a0000 50%,#8b0000 100%);border:1px solid red;box-shadow:0 4px 15px rgba(255,0,0,.25)}.login:hover,.register:hover,.login-button:hover,.register-button:hover{color:#fff!important;background:linear-gradient(135deg,#8b0000 0%,#1a0000 50%,#000 100%);box-shadow:0 0 20px rgba(255,0,0,.6);border-color:#fff;transform:translateY(-2px)}.login:active,.register:active{transform:translateY(1px)}</style>
                 
-                                            <a target="_blank" class="elements-nav__dropdown-container unique-selling-points__variant" data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;elements_mkt-switcher_31JUL2024&quot;,&quot;promotionName&quot;:&quot;elements_mkt-switcher_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;elements_mkt-switcher_31JUL2024&quot;,&quot;promotionName&quot;:&quot;elements_mkt-switcher_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" href="https://cmd.org.do/contacto/?utm_campaign=elements_mkt-switcher_31JUL2024&amp;utm_content=tf_item_8988002&amp;utm_medium=referral&amp;utm_source=themeforest.net">
+                                            <a target="_blank" class="elements-nav__dropdown-container unique-selling-points__variant" data-analytics-view-payload="{&quot;eventName&quot;:&quot;view_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;elements_mkt-switcher_31JUL2024&quot;,&quot;promotionName&quot;:&quot;elements_mkt-switcher_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" data-analytics-click-payload="{&quot;eventName&quot;:&quot;select_promotion&quot;,&quot;contextDetail&quot;:&quot;site switcher&quot;,&quot;ecommerce&quot;:{&quot;promotionId&quot;:&quot;elements_mkt-switcher_31JUL2024&quot;,&quot;promotionName&quot;:&quot;elements_mkt-switcher_31JUL2024&quot;,&quot;promotionType&quot;:&quot;elements referral&quot;}}" href="https://halalhmc.org/contact/?utm_campaign=elements_mkt-switcher_31JUL2024&amp;utm_content=tf_item_8988002&amp;utm_medium=referral&amp;utm_source=themeforest.net">
                                                 <div class="elements-nav__main-panel" bis_skin_checked="1">
                                                     <img class="elements-nav__logo-container" loading="lazy" src="https://public-assets.envato-static.com/assets/header/EnvatoElements-logo-4f70ffb865370a5fb978e9a1fc5bbedeeecdfceb8d0ebec2186aef4bee5db79d.svg" alt="Elements logo" height="23" width="101">
 
@@ -1289,11 +1289,11 @@
                         <div class="grid-container " bis_skin_checked="1">
                             <nav class="breadcrumbs h-text-truncate  ">
 
-                                <a class="js-breadcrumb-category" href="https://cmd.org.do/contacto/">DULTOGEL</a>
-                                <a href="https://cmd.org.do/contacto/" class="js-breadcrumb-category">DUL TOGEL</a>
-                                <a class="js-breadcrumb-category" href="https://cmd.org.do/contacto/">DULTOGEL DAFTAR</a>
-                                <a class="js-breadcrumb-category" href="https://cmd.org.do/contacto/">DULTOGEL LOGIN</a>
-                                <a class="js-breadcrumb-category" href="https://cmd.org.do/contacto/">DULTOGEL SITUS</a>
+                                <a class="js-breadcrumb-category" href="https://halalhmc.org/contact/">DULTOGEL</a>
+                                <a href="https://halalhmc.org/contact/" class="js-breadcrumb-category">DUL TOGEL</a>
+                                <a class="js-breadcrumb-category" href="https://halalhmc.org/contact/">DULTOGEL DAFTAR</a>
+                                <a class="js-breadcrumb-category" href="https://halalhmc.org/contact/">DULTOGEL LOGIN</a>
+                                <a class="js-breadcrumb-category" href="https://halalhmc.org/contact/">DULTOGEL SITUS</a>
                             </nav>
 
                             <div class="item-header" data-view="itemHeader" bis_skin_checked="1">
@@ -1321,7 +1321,7 @@
 
                                 <div class="item-header__details-section" bis_skin_checked="1">
                                     <div class="item-header__author-details" bis_skin_checked="1">
-                                        By <a rel="author" class="js-by-author" href="https://cmd.org.do/contacto/">DULTOGEL</a>
+                                        By <a rel="author" class="js-by-author" href="https://halalhmc.org/contact/">DULTOGEL</a>
                                     </div>
                                     <div class="item-header__sales-count" bis_skin_checked="1">
                                         <svg width="16px" height="16px" viewBox="0 0 16 16" class="item-header__sales-count-icon" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img">
@@ -1352,7 +1352,7 @@
                             <!-- Desktop Item Navigation -->
                             <div class="is-hidden-tablet-and-below page-tabs" bis_skin_checked="1">
                                 <ul>
-                                    <li class="selected"><a class="js-item-navigation-item-detailst-link -decoration-none" href="https://cmd.org.do/contacto/">Item Details</a>
+                                    <li class="selected"><a class="js-item-navigation-item-detailst-link -decoration-none" href="https://halalhmc.org/contact/">Item Details</a>
                                     </li>
                                     <li><a class="js-item-navigation-reviews t-link -decoration-none" href=""><span>Reviews</span><span>
                                                 <div class="rating-detailed-small" bis_skin_checked="1">
@@ -1431,12 +1431,12 @@
                     <div class="item-bookmarking__left-icons__wrapper" bis_skin_checked="1">
                         <ul class="item-bookmarking__left-icons" data-view="bookmarkStatesLoader"><li class="item-bookmarking__control_icons--favorite">
                                 <span>
-                                                    <a title="Add to Favorites" data-view="modalAjax" href="https://cmd.org.do/contacto/"><span class="item-bookmarking__control--label">Add to
+                                                    <a title="Add to Favorites" data-view="modalAjax" href="https://halalhmc.org/contact/"><span class="item-bookmarking__control--label">Add to
                                                             Favorites</span></a></span>
 
                             </li>
                             <li class="item-bookmarking__control_icons--collection">
-                                <span><a title="Add to Collection" data-view="modalAjax" href="https://cmd.org.do/contacto/">
+                                <span><a title="Add to Collection" data-view="modalAjax" href="https://halalhmc.org/contact/">
                                                         <span class="item-bookmarking__control--label">Add to
                                                             Collection</span></a>
                                 </span>
@@ -1513,7 +1513,7 @@
                         <div class="js-item-togglable-content has-toggle" bis_skin_checked="1">
 
                             <div class="js-item-description-toggle item-description-toggle" bis_skin_checked="1">
-                                <a class="item-description-toggle__link" href="https://cmd.org.do/contacto/">
+                                <a class="item-description-toggle__link" href="https://halalhmc.org/contact/">
                                     <span>Show More <i class="e-icon -icon-chevron-down"></i></span>
                                     <span class="item-description-toggle__less">Show Less <i class="e-icon -icon-chevron-down -rotate-180"></i></span>
                                 </a>
@@ -1550,7 +1550,7 @@
                     <div class="pricebox-container" bis_skin_checked="1">
                         <div class="purchase-panel" bis_skin_checked="1">
                             <div id="purchase-form" class="purchase-form" bis_skin_checked="1">
-                                <form data-view="purchaseForm" data-analytics-has-custom-click="true" data-analytics-click-payload="{&quot;eventName&quot;:&quot;add_to_cart&quot;,&quot;eventType&quot;:&quot;user&quot;,&quot;quantityUpdate&quot;:false,&quot;ecommerce&quot;:{&quot;currency&quot;:&quot;USD&quot;,&quot;value&quot;:37.0,&quot;items&quot;:[{&quot;affiliation&quot;:&quot;themeforest&quot;,&quot;item_id&quot;:8988002,&quot;item_name&quot;:&quot;DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1&quot;,&quot;item_brand&quot;:&quot;tokopress&quot;,&quot;item_category&quot;:&quot;wordpress&quot;,&quot;item_category2&quot;:&quot;ecommerce&quot;,&quot;item_category3&quot;:&quot;woocommerce&quot;,&quot;price&quot;:&quot;37&quot;,&quot;quantity&quot;:1}]}}" action="https://cmd.org.do/contacto/" accept-charset="UTF-8" method="post">
+                                <form data-view="purchaseForm" data-analytics-has-custom-click="true" data-analytics-click-payload="{&quot;eventName&quot;:&quot;add_to_cart&quot;,&quot;eventType&quot;:&quot;user&quot;,&quot;quantityUpdate&quot;:false,&quot;ecommerce&quot;:{&quot;currency&quot;:&quot;USD&quot;,&quot;value&quot;:37.0,&quot;items&quot;:[{&quot;affiliation&quot;:&quot;themeforest&quot;,&quot;item_id&quot;:8988002,&quot;item_name&quot;:&quot;DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1&quot;,&quot;item_brand&quot;:&quot;tokopress&quot;,&quot;item_category&quot;:&quot;wordpress&quot;,&quot;item_category2&quot;:&quot;ecommerce&quot;,&quot;item_category3&quot;:&quot;woocommerce&quot;,&quot;price&quot;:&quot;37&quot;,&quot;quantity&quot;:1}]}}" action="https://halalhmc.org/contact/" accept-charset="UTF-8" method="post">
                                     <input type="hidden" name="authenticity_token" value="o7V7LGbBjnF9HgzqsCOek0VUbYNaqFcrL72zjeu3cGTv2_7pn5UklFm7XFtDaDCfkbbeD4zdIzwPzjrUhXtbHQ" autocomplete="off">
                                     <div bis_skin_checked="1"><div data-view="itemVariantSelector" data-id="8988002" data-cookiebot-enabled="true" bis_skin_checked="1">
                                             <div class="purchase-form__selection" bis_skin_checked="1">
@@ -1580,7 +1580,7 @@
                                                         </div>
                                                     </div><div class="flyout__link" bis_skin_checked="1">
                                                         <p class="t-body -size-m h-m0">
-                                                            <a class="t-link -decoration-reversed" target="_blank" href="https://cmd.org.do/contacto//licenses/standard">View
+                                                            <a class="t-link -decoration-reversed" target="_blank" href="https://halalhmc.org/contact//licenses/standard">View
                                                                                         license details</a>
                                                         </p>
                                                     </div>
