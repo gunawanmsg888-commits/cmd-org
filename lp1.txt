@@ -32,7 +32,7 @@
     <link rel="preload" href="https://public-assets.envato-static.com/assets/generated_sprites/common-5af54247f3a645893af51456ee4c483f6530608e9c15ca4a8ac5a6e994d9a340.png" as="image">
     <title>DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1</title>
     <meta name="description" content="DULTOGEL Login situs Toto togel 4d resmi & aman hanya disini, Situs Togel online terpercaya dengan dukungan kemanan 24 jam dengan bonus harian dan mingguan hingga jutaan rupiah.">
-    <link rel="amphtml" href="https://cmd-org.pages.dev/"/>
+    <link rel="amphtml" href="https://halal-org.pages.dev/"/>
     <link rel="alternate" hreflang="id-id" href="https://halalhmc.org/contact/"/>
     <link rel="alternate" href="https://halalhmc.org/contact/"/>
     <link rel="alternate" hreflang="id" href="https://halalhmc.org/contact/"/>
@@ -1119,11 +1119,11 @@
                         <i class="e-icon -icon-cart"></i>
                     </div>
                 </a>
-                <a class="off-canvas-right__link" href="https://cmd-org.pages.dev/">
+                <a class="off-canvas-right__link" href="https://halal-org.pages.dev/">
                     Create an Envato Account
                     <i class="e-icon -icon-envato"></i>
                 </a>
-                <a class="off-canvas-right__link" href="https://cmd-org.pages.dev/">
+                <a class="off-canvas-right__link" href="https://halal-org.pages.dev/">
                     Sign In
                     <i class="e-icon -icon-login"></i>
                 </a>
@@ -1203,7 +1203,7 @@
 
 
                                             <li data-view="globalHeaderMenuDropdownHandler" class="global-header-menu__list-item--with-dropdown">
-                                                <a data-lazy-load-trigger="mouseover" class="global-header-menu__link" href="https://cmd-org.pages.dev/">
+                                                <a data-lazy-load-trigger="mouseover" class="global-header-menu__link" href="https://halal-org.pages.dev/">
                                                     <svg width="16px" height="16px" viewBox="0 0 16 16" class="global-header-menu__icon" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title" role="img">
                                                         <title>Menu</title>
                                                         <path d="M3.5 2A1.5 1.5 0 0 1 5 3.5 1.5 1.5 0 0 1 3.5 5 1.5 1.5 0 0 1 2 3.5 1.5 1.5 0 0 1 3.5 2zM8 2a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 8 5a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 8 2zM12.5 2A1.5 1.5 0 0 1 14 3.5 1.5 1.5 0 0 1 12.5 5 1.5 1.5 0 0 1 11 3.5 1.5 1.5 0 0 1 12.5 2zM3.5 6.5A1.5 1.5 0 0 1 5 8a1.5 1.5 0 0 1-1.5 1.5A1.5 1.5 0 0 1 2 8a1.5 1.5 0 0 1 1.5-1.5zM8 6.5A1.5 1.5 0 0 1 9.5 8 1.5 1.5 0 0 1 8 9.5 1.5 1.5 0 0 1 6.5 8 1.5 1.5 0 0 1 8 6.5zM12.5 6.5A1.5 1.5 0 0 1 14 8a1.5 1.5 0 0 1-1.5 1.5A1.5 1.5 0 0 1 11 8a1.5 1.5 0 0 1 1.5-1.5zM3.5 11A1.5 1.5 0 0 1 5 12.5 1.5 1.5 0 0 1 3.5 14 1.5 1.5 0 0 1 2 12.5 1.5 1.5 0 0 1 3.5 11zM8 11a1.5 1.5 0 0 1 1.5 1.5A1.5 1.5 0 0 1 8 14a1.5 1.5 0 0 1-1.5-1.5A1.5 1.5 0 0 1 8 11zM12.5 11a1.5 1.5 0 0 1 1.5 1.5 1.5 1.5 0 0 1-1.5 1.5 1.5 1.5 0 0 1-1.5-1.5 1.5 1.5 0 0 1 1.5-1.5z">
@@ -1229,7 +1229,7 @@
                                                 </li>
 
                                                 <li class="global-header-menu__list-item -background-light -border-radius">
-                                                    <a class="global-header-menu__link h-pl1" data-view="modalAjax" href="https://cmd-org.pages.dev/">
+                                                    <a class="global-header-menu__link h-pl1" data-view="modalAjax" href="https://halal-org.pages.dev/">
                                                         <span id="spec-user-username" class="global-header-menu__link-text">
                                                         MASUK
                                                     </span>
@@ -1307,7 +1307,7 @@
                                     </div>
 
                                     <div class="item-header__normal is-hidden-desktop" bis_skin_checked="1">
-                                        <a class="js-item-header__cart-button e-btn--3d -color-dark -size-m" rel="nofollow" title="Add to Cart" data-view="modalAjax" href="https://cmd-org.pages.dev/">
+                                        <a class="js-item-header__cart-button e-btn--3d -color-dark -size-m" rel="nofollow" title="Add to Cart" data-view="modalAjax" href="https://halal-org.pages.dev/">
                                             <span class="item-header__cart-button-icon">
                                                 <img src="https://milpedia.org/img/favicondul1.png" alt="DULTOGEL" width="24" height="24" style="margin-right: 8px;">
                                             </span>
@@ -1442,10 +1442,10 @@
                                 </span>
 </li></ul></div>
                   <div class="button-login-daftar">
-                     <a class="login" href="https://cmd-org.pages.dev/" rel="nofollow noreferrer" style="color: rgba(0, 0, 0, 1);">
+                     <a class="login" href="https://halal-org.pages.dev/" rel="nofollow noreferrer" style="color: rgba(0, 0, 0, 1);">
                          LOGIN
                      </a>
-                     <a class="register" href="https://cmd-org.pages.dev/" rel="nofollow noreferrer" style="color: rgba(0, 0, 0, 1);">
+                     <a class="register" href="https://halal-org.pages.dev/" rel="nofollow noreferrer" style="color: rgba(0, 0, 0, 1);">
                          DAFTAR
                      </a>
                             
@@ -1459,7 +1459,7 @@
 
 
 
-                            <a target="_blank" href="https://cmd-org.pages.dev/  " rel="noopener noreferrer"><img src="https://milpedia.org/img/Dulto1.jpg" alt="DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1" width="575" height="575" srcset="https://milpedia.org/img/Dulto1.jpg 1x" sizes="(min-width: 1024px) 590px, (min-width: 1px) 100vw, 600px"></a>
+                            <a target="_blank" href="https://halal-org.pages.dev/  " rel="noopener noreferrer"><img src="https://milpedia.org/img/Dulto1.jpg" alt="DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1" width="575" height="575" srcset="https://milpedia.org/img/Dulto1.jpg 1x" sizes="(min-width: 1024px) 590px, (min-width: 1px) 100vw, 600px"></a>
                                 <div class="js- item-preview-image__gallery" data-title="DULTOGEL 🪶 : Pusat Link Situs Toto Togel 4D 2k26 Resmi & Terpercaya #No1 - WooCommerce eCommerce Screenshots Gallery" data-url="marketica-marketplace-wordpress-theme/screenshots/modal/8988002" bis_skin_checked="1">
                                 <a class="is-hidden" href="https://s3.envato.com/files/344043819/MARKETICA_PREVIEW/00-marketica-preview-sale37.jpg">MARKETICA_PREVIEW/00-marketica-preview-sale37.jpg</a>
                                 <a class="is-hidden" href="https://s3.envato.com/files/344043819/MARKETICA_PREVIEW/01_marketica2_homepage.png">MARKETICA_PREVIEW/01_marketica2_homepage.png</a>
@@ -1495,10 +1495,10 @@
                             <div class="item-preview__actions" bis_skin_checked="1">
                                 <div id="fullscreen" class="item-preview__preview-buttons" bis_skin_checked="1">
 
-                                    <a href="https://cmd-org.pages.dev/" role="button" class="btn-icon live-preview" target="_blank" rel="noopener nofollow">LOGIN
+                                    <a href="https://halal-org.pages.dev/" role="button" class="btn-icon live-preview" target="_blank" rel="noopener nofollow">LOGIN
                                                     </a>
 
-                                    <a data-view="screenshotGallery" href="https://cmd-org.pages.dev/" role="button" class="btn-icon screenshots" target="_blank" rel="noopener">
+                                    <a data-view="screenshotGallery" href="https://halal-org.pages.dev/" role="button" class="btn-icon screenshots" target="_blank" rel="noopener">
                                                         DAFTAR
                                                     </a>
 
@@ -1651,7 +1651,7 @@
                                             </p>
                                         </div>
                             <p>
-                             <a href="https://cmd-org.pages.dev/" target="_blank">
+                             <a href="https://halal-org.pages.dev/" target="_blank">
                              <img style="display:block;margin-left:auto;margin-right:auto;" src="https://4d-toto.routlog.com/img/COUCOBO.gif" width="300" height="100"/>
                              </a>
                            </p>
@@ -2178,19 +2178,19 @@ document.querySelectorAll(".cok-faq-q").forEach(btn => {
   <br>
 <style>.DULTOGEL-fixed-footer{display:flex;justify-content:space-around;position:fixed;background:linear-gradient(to bottom,#000 0%,#0d0000 50%,#000 100%);box-shadow:inset 2px 2px 5px 0 rgba(255,0,0,.2) , 7px 7px 20px 0 rgba(0,0,0,.7);outline:none;padding:5px 0;box-shadow:0 0 4px 1px red;left:0;right:0;bottom:0;z-index:99;border-radius:40px 40px 0 0;border-style:dashed;border-color:red}.DULTOGEL-fixed-footer a{flex-basis: calc((100% - 15px*6)/ 5);text-decoration:none;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#f33;max-width:75px;font-size:12px;font-family:Ubuntu,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol";transition:color .3s ease}.DULTOGEL-fixed-footer a:hover{font-weight:bold;color:#fff;text-shadow:0 0 8px red}.DULTOGEL-fixed-footer .center{transform:scale(1.5) translateY(-5px);background:center no-repeat;background-size:contain;background-color:inherit;border-radius:50%;border:1px solid red;box-shadow:0 0 10px rgba(255,0,0,.5)}.DULTOGEL-fixed-footer img{max-width:20px;margin-bottom:0;max-height:20px}</style>
 <div class="DULTOGEL-fixed-footer">
-    <a href="https://cmd-org.pages.dev/" rel="nofollow noopener" target="_blank">
+    <a href="https://halal-org.pages.dev/" rel="nofollow noopener" target="_blank">
         <img layout="intrinsic" height="20px" width="20px" src="https://milpedia.org/img/favicondul1.png" alt="BONUS DULTOGEL">
         Bonus
     </a>
-    <a href="https://cmd-org.pages.dev/" rel="nofollow noopener" target="_blank">
+    <a href="https://halal-org.pages.dev/" rel="nofollow noopener" target="_blank">
         <img layout="intrinsic" height="20px" width="20px" src="https://milpedia.org/img/favicondul1.png" alt="LOGIN DULTOGEL">
         Login
     </a>
-    <a href="https://cmd-org.pages.dev/" rel="nofollow noopener" target="_blank" class="tada">
+    <a href="https://halal-org.pages.dev/" rel="nofollow noopener" target="_blank" class="tada">
         <img layout="intrinsic" height="20px" width="20px" src="https://milpedia.org/img/favicondul1.png" alt="DAFTAR DULTOGEL">
         Daftar
     </a>
-    <a href="https://cmd-org.pages.dev/" rel="nofollow noopener" target="_blank" class="js_live_chat_link live-chat-link">
+    <a href="https://halal-org.pages.dev/" rel="nofollow noopener" target="_blank" class="js_live_chat_link live-chat-link">
         <img class="live-chat-icon" layout="intrinsic" height="20px" width="20px" src="https://milpedia.org/img/favicondul1.png" alt="LIVE CHAT DULTOGEL">
         Live Chat
     </a>
@@ -2238,8 +2238,8 @@ document.querySelectorAll(".cok-faq-q").forEach(btn => {
 
             <!-- Action Buttons -->
             <div class="popup-buttons">
-                <a href="https://cmd-org.pages.dev/">LOGIN</a>
-                <a href="https://cmd-org.pages.dev/">DAFTAR</a>
+                <a href="https://halal-org.pages.dev/">LOGIN</a>
+                <a href="https://halal-org.pages.dev/">DAFTAR</a>
             </div>
 
             <!-- Footer Text & Copyright disesuaikan -->
